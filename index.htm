@@ -1,0 +1,622 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>&lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;title&gt;Jungle Adventure Quiz&lt;/title&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;style&gt;</p>
+
+<p class=MsoNormal>body {</p>
+
+<p class=MsoNormal>    font-family: Arial;</p>
+
+<p class=MsoNormal>    background: linear-gradient(#14532d, #166534);</p>
+
+<p class=MsoNormal>    color: white;</p>
+
+<p class=MsoNormal>    text-align: center;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.container { max-width: 800px; margin: auto; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.hidden { display: none; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.card {</p>
+
+<p class=MsoNormal>    background: rgba(0,0,0,0.4);</p>
+
+<p class=MsoNormal>    padding: 20px;</p>
+
+<p class=MsoNormal>    border-radius: 15px;</p>
+
+<p class=MsoNormal>    margin-top: 20px;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>/* Avatar */</p>
+
+<p class=MsoNormal>.avatar {</p>
+
+<p class=MsoNormal>    font-size: 60px;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>/* Map */</p>
+
+<p class=MsoNormal>.map {</p>
+
+<p class=MsoNormal>    display: flex;</p>
+
+<p class=MsoNormal>    justify-content: space-around;</p>
+
+<p class=MsoNormal>    margin-top: 20px;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.stage {</p>
+
+<p class=MsoNormal>    width: 60px;</p>
+
+<p class=MsoNormal>    height: 60px;</p>
+
+<p class=MsoNormal>    border-radius: 50%;</p>
+
+<p class=MsoNormal>    background: gray;</p>
+
+<p class=MsoNormal>    line-height: 60px;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.stage.active { background: gold; }</p>
+
+<p class=MsoNormal>.stage.done { background: limegreen; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>/* buttons */</p>
+
+<p class=MsoNormal>button {</p>
+
+<p class=MsoNormal>    padding: 10px;</p>
+
+<p class=MsoNormal>    margin: 5px;</p>
+
+<p class=MsoNormal>    border-radius: 10px;</p>
+
+<p class=MsoNormal>    cursor: pointer;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.red { background:red; }</p>
+
+<p class=MsoNormal>.blue { background:blue; }</p>
+
+<p class=MsoNormal>.yellow { background:gold; }</p>
+
+<p class=MsoNormal>.green { background:green; }</p>
+
+<p class=MsoNormal>.purple { background:purple; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>.players {</p>
+
+<p class=MsoNormal>    font-size: 12px;</p>
+
+<p class=MsoNormal>    margin-top: 10px;</p>
+
+<p class=MsoNormal>    color: #ddd;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;container&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;!-- LOGIN --&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;login&quot; class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;h2&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#127796;</span>
+Jungle Adventure&lt;/h2&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;name&quot; placeholder=&quot;Name / <span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1575;&#1587;&#1605;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;&gt;&lt;br&gt;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;class&quot; placeholder=&quot;Class / <span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1589;&#1601;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;&gt;&lt;br&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;p&gt;Choose Avatar&lt;/p&gt;</p>
+
+<p class=MsoNormal>&lt;button onclick=&quot;setAvatar('<span style='font-family:
+"Segoe UI Emoji",sans-serif'>&#129489;</span>')&quot;&gt;Boy&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button onclick=&quot;setAvatar('<span style='font-family:
+"Segoe UI Emoji",sans-serif'>&#128103;</span>')&quot;&gt;Girl&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;p&gt;Select Level&lt;/p&gt;</p>
+
+<p class=MsoNormal>&lt;button class=&quot;red&quot;
+onclick=&quot;setLevel('B')&quot;&gt;&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button class=&quot;blue&quot;
+onclick=&quot;setLevel('B')&quot;&gt;&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button class=&quot;yellow&quot;
+onclick=&quot;setLevel('I')&quot;&gt;&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button class=&quot;green&quot;
+onclick=&quot;setLevel('A')&quot;&gt;&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button class=&quot;purple&quot;
+onclick=&quot;setLevel('A')&quot;&gt;&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;br&gt;&lt;br&gt;</p>
+
+<p class=MsoNormal>&lt;button
+onclick=&quot;startGame()&quot;&gt;Start&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;!-- MAP --&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;mapScreen&quot; class=&quot;hidden
+card&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;h2&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128506;&#65039;</span>
+Adventure Map&lt;/h2&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;avatar&quot;
+id=&quot;avatarDisplay&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;p id=&quot;playerName&quot;&gt;&lt;/p&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;map&quot;
+id=&quot;map&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;players&quot;
+id=&quot;playersHere&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;button onclick=&quot;startStage()&quot;&gt;Enter
+Stage&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;!-- GAME --&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;game&quot; class=&quot;hidden
+card&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;h2 id=&quot;stageTitle&quot;&gt;&lt;/h2&gt;</p>
+
+<p class=MsoNormal>&lt;p id=&quot;question&quot;&gt;&lt;/p&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;answers&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;p&gt;Score: &lt;span
+id=&quot;score&quot;&gt;0&lt;/span&gt;&lt;/p&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;!-- LEADERBOARD --&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;leaderboard&quot; class=&quot;hidden
+card&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;h2&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#127942;</span>
+Top 5&lt;/h2&gt;</p>
+
+<p class=MsoNormal>&lt;ul id=&quot;topList&quot;&gt;&lt;/ul&gt;</p>
+
+<p class=MsoNormal>&lt;button
+onclick=&quot;restart()&quot;&gt;Restart&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;script&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>let player = {stage:0};</p>
+
+<p class=MsoNormal>let score = 0;</p>
+
+<p class=MsoNormal>let mistakes = [];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>const questions = [</p>
+
+<p class=MsoNormal>{q:&quot;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1607;&#1615;&#1608;&#1614;</span><span
+dir=LTR></span><span dir=LTR></span> ___&quot;, options:[&quot;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1591;&#1614;&#1608;&#1610;&#1604;&quot;,&quot;&#1591;&#1614;&#1608;&#1610;&#1604;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;], correct:0,
+type:&quot;pronoun&quot;},</p>
+
+<p class=MsoNormal>{q:&quot;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1607;&#1616;&#1610;&#1614;</span><span
+dir=LTR></span><span dir=LTR></span> ___&quot;, options:[&quot;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1587;&#1614;&#1605;&#1610;&#1606;&quot;,&quot;&#1587;&#1614;&#1605;&#1610;&#1606;&#1614;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;], correct:1,
+type:&quot;pronoun&quot;},</p>
+
+<p class=MsoNormal>{q:&quot;Opposite <span lang=AR-SA dir=RTL style='font-family:
+"Arial",sans-serif'>&#1591;&#1608;&#1610;&#1604;</span><span dir=LTR></span><span
+dir=LTR></span>&quot;, options:[&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1602;&#1589;&#1610;&#1585;&quot;,&quot;&#1603;&#1576;&#1610;&#1585;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;], correct:0,
+type:&quot;opposite&quot;},</p>
+
+<p class=MsoNormal>{q:&quot;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1607;&#1615;&#1608;&#1614;
+&#1593;&#1616;&#1606;&#1618;&#1583;&#1614;&#1607;&#1615;</span><span dir=LTR></span><span
+dir=LTR></span> ___&quot;, options:[&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1588;&#1593;&#1585;&quot;,&quot;&#1593;&#1610;&#1606;&#1575;&#1606;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;], correct:0,
+type:&quot;possession&quot;}</p>
+
+<p class=MsoNormal>];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function setAvatar(a){ player.avatar = a; }</p>
+
+<p class=MsoNormal>function setLevel(l){ player.level = l; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function startGame(){</p>
+
+<p class=MsoNormal>    player.name =
+document.getElementById(&quot;name&quot;).value;</p>
+
+<p class=MsoNormal>    player.class =
+document.getElementById(&quot;class&quot;).value;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;login&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;mapScreen&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;avatarDisplay&quot;).innerText = player.avatar;</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;playerName&quot;).innerText = player.name;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    drawMap();</p>
+
+<p class=MsoNormal>    simulatePlayers();</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function drawMap(){</p>
+
+<p class=MsoNormal>    let map = document.getElementById(&quot;map&quot;);</p>
+
+<p class=MsoNormal>    map.innerHTML = &quot;&quot;;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    for(let i=0;i&lt;4;i++){</p>
+
+<p class=MsoNormal>        let div = document.createElement(&quot;div&quot;);</p>
+
+<p class=MsoNormal>        div.className = &quot;stage&quot;;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        if(i &lt; player.stage)
+div.classList.add(&quot;done&quot;);</p>
+
+<p class=MsoNormal>        else if(i === player.stage)
+div.classList.add(&quot;active&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        div.innerText = i+1;</p>
+
+<p class=MsoNormal>        map.appendChild(div);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function simulatePlayers(){</p>
+
+<p class=MsoNormal>    let fake =
+[&quot;Ali&quot;,&quot;Sara&quot;,&quot;Omar&quot;,&quot;Lina&quot;];</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;playersHere&quot;).innerText =</p>
+
+<p class=MsoNormal>        &quot;Players here: &quot; + fake.join(&quot;,
+&quot;);</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function startStage(){</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;mapScreen&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;game&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>    loadQuestion();</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function loadQuestion(){</p>
+
+<p class=MsoNormal>    if(player.stage &gt;= questions.length){</p>
+
+<p class=MsoNormal>        endGame();</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    let q = questions[player.stage];</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;stageTitle&quot;).innerText = &quot;Stage &quot;
++ (player.stage+1);</p>
+
+<p class=MsoNormal>    document.getElementById(&quot;question&quot;).innerText
+= q.q;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    let answers =
+document.getElementById(&quot;answers&quot;);</p>
+
+<p class=MsoNormal>    answers.innerHTML = &quot;&quot;;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    q.options.forEach((opt,i)=&gt;{</p>
+
+<p class=MsoNormal>        let btn =
+document.createElement(&quot;button&quot;);</p>
+
+<p class=MsoNormal>        btn.innerText = opt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        btn.onclick = ()=&gt;{</p>
+
+<p class=MsoNormal>            if(i === q.correct){</p>
+
+<p class=MsoNormal>                score += 10;</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                mistakes.push(q.type);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>           
+document.getElementById(&quot;score&quot;).innerText = score;</p>
+
+<p class=MsoNormal>            player.stage++;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>           
+document.getElementById(&quot;game&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>           
+document.getElementById(&quot;mapScreen&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            drawMap();</p>
+
+<p class=MsoNormal>        };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        answers.appendChild(btn);</p>
+
+<p class=MsoNormal>    });</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function endGame(){</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;game&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>   
+document.getElementById(&quot;leaderboard&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    let data =
+JSON.parse(localStorage.getItem(&quot;students&quot;)||&quot;[]&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    data.push({name:player.name, score:score});</p>
+
+<p class=MsoNormal>    localStorage.setItem(&quot;students&quot;,
+JSON.stringify(data));</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    data.sort((a,b)=&gt;b.score-a.score);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    let top = data.slice(0,5);</p>
+
+<p class=MsoNormal>    let list = document.getElementById(&quot;topList&quot;);</p>
+
+<p class=MsoNormal>    list.innerHTML = &quot;&quot;;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    top.forEach(s=&gt;{</p>
+
+<p class=MsoNormal>        let li = document.createElement(&quot;li&quot;);</p>
+
+<p class=MsoNormal>        li.innerText = s.name + &quot; - &quot; + s.score;</p>
+
+<p class=MsoNormal>        list.appendChild(li);</p>
+
+<p class=MsoNormal>    });</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>function restart(){</p>
+
+<p class=MsoNormal>    location.reload();</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;/script&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
